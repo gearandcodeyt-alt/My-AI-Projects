@@ -1,0 +1,9 @@
+
+{
+  "name": "Reasoning & Analytical Multi-Agent",
+  "description": "An advanced AI agent that analyzes PDF, Office docs, and live scans to provide deep critical insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
